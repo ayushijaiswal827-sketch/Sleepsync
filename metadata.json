@@ -1,0 +1,6 @@
+{
+  "name": "Sleep Habit Tracker",
+  "description": "A local-first sleep habit tracker for students and adults using browser Local Storage with midnight-crossing calculations, weekly trends, and rule-based insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
